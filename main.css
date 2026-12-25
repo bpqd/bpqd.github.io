@@ -7,3 +7,13 @@ table.border td, table.border th {
     border: 1px solid #999;
     background: #EEE;
 }
+
+/* список второго уровня с якорями */
+ul ul {
+	list-style: none;
+}
+
+/* список второго уровня с якорями */
+ul ul li::before {
+    content: "# ";
+}
