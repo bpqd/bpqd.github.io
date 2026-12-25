@@ -13,7 +13,7 @@ ul ul { list-style: none; }
 ul ul li::before { content: "# "; }
 
 /* список etc (чтобы третий уровень был под вторым) */
-.li-etc { list-style: none; } /* Убирает лишнюю решетку # над словом etc */
+.li-etc::before { content: none; } /* Убирает лишнюю решетку # над словом etc */
 .li-etc ul { padding-left: 0; } /* Убирает сдвиг вправо у скрытых пунктов */
 
 
